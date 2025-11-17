@@ -7,8 +7,9 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class LiveApplication {
 
 	public static void main(String[] args) {
-		System.out.println("Hello World!");
+		System.out.println("Backend Started");
 		SpringApplication.run(LiveApplication.class, args);
+        System.out.println("Backend Closed");
 	}
 
 }

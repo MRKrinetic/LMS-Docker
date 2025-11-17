@@ -1,13 +1,13 @@
-package com.example.live.user;
+package com.example.live.LMS.entity;
 
+import com.example.live.LMS.userType;
 import jakarta.persistence.*;
 
 @Entity
 @Table(name = "users")
 public class User {
-  
   @Id
-  @GeneratedValue(strategy = GenerationType.AUTO)
+  @Column(name = "studentId")
   private Long id;
 
   @Column(name = "name")
@@ -16,9 +16,20 @@ public class User {
   @Column(name = "email")
   private String email;
 
-  //getters and setters
+  @Enumerated(EnumType.STRING)
+  @Column(name = "userType")
+  private userType type;
 
-  public Long getId() {
+    public userType getType() {
+        return type;
+    }
+
+    public void setType(userType type) {
+        this.type = type;
+    }
+
+
+    public Long getId() {
     return id;
   }
 

@@ -1,7 +1,9 @@
-package com.example.live.user;
+package com.example.live.LMS.controller;
 
 import java.util.List;
 
+import com.example.live.LMS.repository.UserRepository;
+import com.example.live.LMS.entity.User;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
